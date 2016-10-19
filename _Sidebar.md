@@ -1,12 +1,13 @@
 * **[Home](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
 
-* **Installation[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)**
+* **Installation**
 
 * **User Guide**
 
-* **Developer**
+* **[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)**
 
     *  **Classes**
+    *  **State Machine**
 
 * **EyeTracker SDK's**
     * **TobiEyeX**
