@@ -6,7 +6,7 @@
 
 * **[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)**
     *  **Application Architecture**
-    *  **Classes**
+    *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
     *  **State Machine**
 
