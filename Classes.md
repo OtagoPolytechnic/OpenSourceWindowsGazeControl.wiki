@@ -22,14 +22,37 @@ Once all set up, the DrawHighlight method is called by the owning object to draw
 
 
 **How it works** An EHighlightShader enum is passed into the CreateShader method this is check with a switch staement and the apprpriate GazeHighlightShager is instantiated and passed back.
-
+<br>
 <br>
 <br>
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ShaderEnum.PNG" align="right">
 <br>
 <br>
 <br>
+<br>
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/rtogShader.PNG" align="right">
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ---
+
+### IGazeHighlightShader [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#igazehighlightshader)  
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/IGazeHighlightShader.PNG" align="right">
+
+**Purpose:** This outlines the requiments to create a shader that can be used by the GazeHightlightClass
+
+**Required Method**
+
+    SolidBrush GenerateBrush(int scalarValue, int transValue);
+
+---
+
+
 
 
