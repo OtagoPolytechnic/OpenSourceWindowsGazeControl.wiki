@@ -11,23 +11,25 @@ Decription of each class and how it is used
 **How it works:** At instantiation, it is passed a instance of FixationDectection, the setPercent method is subscribed to the event 'currentProgress' of FixationDectection. When this event happens a data bucket is passed in that contains the current fixation coortdinates and percent of progress through the fixation, this data is recorded and used when the DrawHighLight method is called.  
 During instantiation a canvas is referenced the object that instantiates it, this canvas is where the highglight is drawn. Also initally a enum is passed in, this is what is used to dermin the tye of shader use which is instantiate and passed back by HazeHighlightShaderFactory.
 
-Once all set up, the draw method is called by owning object to draw the highligh over the top of what is needs hightlighted. 
-
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+Once all set up, the DrawHighlight method is called by the owning object to draw the highlight over the top of the passed in canvas. 
 
 ----
 
-### NextClass
+### GazeHighLightShaderFactory [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#gazehighlightshaderfactory)  
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/GazeHighlightShaderFactory.PNG" align="right">
+
+**Purpose** Instantiate different GazeHighlight Shaders, for the GazeHighlight class to draw with.
+
+
+**How it works** An EHighlightShader enum is passed into the CreateShader method this is check with a switch staement and the apprpriate GazeHighlightShager is instantiated and passed back.
+
+<br>
+<br>
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ShaderEnum.PNG" align="right">
+<br>
+<br>
+<br>
+
+---
 
 
