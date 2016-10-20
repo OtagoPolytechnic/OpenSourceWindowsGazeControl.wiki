@@ -8,6 +8,7 @@
     *  **[Application Architecture](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Application-Architecture)**
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
+        * **[GazeHighlightShaderFactory](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlightshaderfactory-)**
     *  **State Machine**
 
 * **EyeTracker SDK's**
