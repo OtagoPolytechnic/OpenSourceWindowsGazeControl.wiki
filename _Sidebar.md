@@ -9,6 +9,7 @@
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
         * **[GazeHighlightShaderFactory](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlightshaderfactory-)**
+        * **[IGazeHighlightShader](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#igazehighlightshader-)**
     *  **State Machine**
 
 * **EyeTracker SDK's**
