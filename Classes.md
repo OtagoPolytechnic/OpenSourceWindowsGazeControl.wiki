@@ -1,4 +1,3 @@
-# Classes
 
 Decription of each class and how it is used
 
