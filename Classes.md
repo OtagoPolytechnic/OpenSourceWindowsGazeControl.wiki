@@ -91,3 +91,6 @@ FixationDetections fixationState is set back to EFixationState.WaitingForFixatio
 
 ---
 
+### KeyboardHook [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#KeyBoardHook)
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/KeyBoardHook.PNG" align="right">
