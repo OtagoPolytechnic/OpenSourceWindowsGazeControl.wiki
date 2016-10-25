@@ -83,5 +83,7 @@ Fixation detection is initiated by the StateManager calling the StartDetectingFi
 * The TimeOutTimer reaches its Elapsed value because no fixation has been reached by the value stored in FixationTimeOutLength property, when this happens TimeOutTimer raises its elapsed event  which fixationTimeOut() is subscribed to. FixationDetections fixationState is set back to EFixationState.WaitingForFixation and stops monitoring the CustomFixationDataStream, it stops the fixationTimer, the SystemFlags.timeOut is raised with the StateManager.
 * The fixationTimer reaches the time set in FixationDetectionTimeLength and raises its elapsed event, the method runActionWhenTimerReachesLimit() is subscribed to this, it stops the timeOutTimer, sets FixationDetections fixationState back to EFixationState.WaitingForFixationRequest and raises SystemFlags.Gaze with the StateManager, the StateManager now knows there has been a successful fixation and calls getXY() which returns the coordinates of the last successful fixation.
 
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/FixationProgressEventsArgs.PNG" align="right">
+
 ---
 
