@@ -52,6 +52,13 @@ Once all set up, the DrawHighlight method is called by the owning object to draw
 
 ---
 
+### CustomFixationDataStream [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#CustomFixationDataStream )
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/CustomFixationDataStream.PNG" align="right">
 
+**Purpose:** Provide stream of data that contains information about where a user's gaze is fixating on screen.
+
+**How It Works:** This class is driven on a from a typical coordinate data stream that comes from an eye tracker containing a x and y coordinate and a timestamp. As Events are fired from the stream of normal coordinates a ring bugger of the x and y coordinates is continually filled. At each event The average gaze location is worked out as well as the variance from the average. When the average is subtracted from the variance it gives the value of the standard deviation, If the standard deviation is 0 for the x axis the current gaze is not moving horizontally the same is true for the y axis except it means the gaze is not moving vertically. The standard deviation of the gaze is checked against a threshold, if below that threshold on both axis, the users eyes are typically not moving it it can be determined that user is starting to fixate on an area on the screen. If the beginning of a fixation is detected, the CustomFixationDataStream will move into a Beginning Fixation state and raise and event with the average gaze location coordinates, a timestamp, and the type of CustomFixationEvent which is EFixationStreamEventType.Start. If the standard deviation of the gaze stays below the threshold the the CustomFoxationDataStream will continue to raise events with the fixation type of EFixationStreamEventType.Middle, This continues until the  gaze moves and the standard deviation goes above the set threshold. From these events fixations can be determined, this work is carried out by the FixationDetection class.
+
+The CustomFixationClass can be tuned by changinc the values of xFixationYhreshold, yFixationThreshold and Buffersize. Lowering 
 
 
