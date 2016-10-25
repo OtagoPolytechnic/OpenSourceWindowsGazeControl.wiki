@@ -12,6 +12,8 @@ During instantiation a canvas is referenced the object that instantiates it, thi
 
 Once all set up, the DrawHighlight method is called by the owning object to draw the highlight over the top of the passed in canvas. 
 
+<br>
+
 ----
 
 ### GazeHighLightShaderFactory [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#gazehighlightshaderfactory)  
@@ -80,10 +82,12 @@ The CustomFixationClass can be tuned by changing the values of xFixationThreshol
 
 Fixation detection is initiated by the StateManager calling the StartDetectingFixation() method of FixationDetection. This changes the fixationState of FixationDetection to EFixationState.DetectingFixation, and starts TimeOutTimer which is used to stop fixation detection if the user takes too long to fixate on something, it also acts a safety if a fixation function is accidentally activated and the user is unable to cancel out of it. Once FixationDetection is in EFixationState.DetectingFixation it starts checking the types of events being raised by CustomfixationDataStream, if a EFixationStreamEventType.Start event occurs a timer called fixationTimer is started, each next event can be either a middle or end event. If it its a middle event   onFixationProgressEvent() is raised which is an event that other objects can subscribe to track the progress of a fixation (currently used by GazeHighlight for user feedback about where they are gazing and how fixation progress is going), also the property's xPosFixation and yPosFixation are updated. This continues until one of the following conditions are meet. 
 * There is a CustomFixationDetectionStream EFixationStreamEventType.End, when this happens Fixation detection stops the fixation timer and goes back to waiting for a EFixationStreamEventType.Start event.
-* The TimeOutTimer reaches its Elapsed value because no fixation has been reached by the value stored in FixationTimeOutLength property, when this happens TimeOutTimer raises its elapsed event  which fixationTimeOut() is subscribed to. FixationDetections fixationState is set back to EFixationState.WaitingForFixation and stops monitoring the CustomFixationDataStream, it stops the fixationTimer, the SystemFlags.timeOut is raised with the StateManager.
+* The TimeOutTimer reaches its Elapsed value because no fixation has been reached by the value stored in FixationTimeOutLength property, when this happens TimeOutTimer raises its elapsed event  which fixationTimeOut() is subscribed to. 
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/FixationProgressEventsArgs.PNG" align="right">
+FixationDetections fixationState is set back to EFixationState.WaitingForFixation and stops monitoring the CustomFixationDataStream, it stops the fixationTimer, the SystemFlags.timeOut is raised with the StateManager.
+
 * The fixationTimer reaches the time set in FixationDetectionTimeLength and raises its elapsed event, the method runActionWhenTimerReachesLimit() is subscribed to this, it stops the timeOutTimer, sets FixationDetections fixationState back to EFixationState.WaitingForFixationRequest and raises SystemFlags.Gaze with the StateManager, the StateManager now knows there has been a successful fixation and calls getXY() which returns the coordinates of the last successful fixation.
 
-<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/FixationProgressEventsArgs.PNG" align="right">
 
 ---
 
