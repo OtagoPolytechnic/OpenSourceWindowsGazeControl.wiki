@@ -74,9 +74,13 @@ The CustomFixationClass can be tuned by changing the values of xFixationThreshol
 
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/FixationDetection.PNG" align="right">
 
-**Purpose:**
+**Purpose:** Transform information for CustomFixationDatastream into usable fixation Events.
 
-**How it works:**
+**How it works:** FixationDetection subscribes the 'next' event from CustomFixationDataStream. From the stream of events FixationDetection calculates if there is a fixation based on the type of fixation event that is raised by CustomFixationDataStrem and how long since the type of event was a EFixationStreamEventType.Start event without being interrupted by a EFixationStreamEventType.End event. If the time limit is reached without being interrupted by EFixationStreamEventType.End a flag is set in the state manager that a fixation has occurred, the stae manager then know to get the coordinates and proceed with its next piece of work.
+
+Fixation detection is initiated by the StateManager calling the StartDetectingFixation() method of FixationDetection. This changes the fixationState of FixationDetection to EFixationState.DetectingFixation, and starts TimeOutTimer which is used to stop fixation detection if the user takes to long to fixate on something, it also acts a safety if a fixation function is accidentally activated and the user is unable to cancel out of it. Once FixationDetection is in EFixationState.DetectingFixation it starts checking the types of events being raised by CustomfixationDataStream if a EFixationStreamEventType.Start event occurs a timer caller fixationTimer is started, each next event can be either a middle or end event. If it its a middle event   onFixationProgressEvent() is raised which is an event that other objects can subscribe to track the progress of a fixation (currently used by GazeHighlight for user feedback about where they are gazing and how fixation progress is going), also the property's xPosFixation and yPosFixation are updated. This continues until one of the following conditions are meet. 
+* There is a CustomFixationDetectionStream EFixationStreamEventType.End, when this happens Fixation detection stops the fixation timer and goes back to waiting for a EFixationStreamEventType.End event.
+* The TimeOutTimer reaches its Elapsed value because no fixation has been reached by the value stored in FixationTimeOutLength property, when this happens TimeOutTimer raises its elapsed event  which fixationTimeOut() is subsribed to. FixationDetections is set to wait for its next call for a fixation and stops monitorting the CustomFixationDataStream, all timers are stopped
 
 ---
 
