@@ -20,7 +20,7 @@ Once all set up, the DrawHighlight method is called by the owning object to draw
 **Purpose** Instantiate different GazeHighlight Shaders, for the GazeHighlight class to draw with.
 
 
-**How it works** An EHighlightShader enum is passed into the CreateShader method this is check with a switch staement and the apprpriate GazeHighlightShager is instantiated and passed back.
+**How it works** An EHighlightShader enum is passed into the CreateShader method this is checked with a switch statement and the appropriate GazeHighlightShader is instantiated and passed back.
 <br>
 <br>
 <br>
