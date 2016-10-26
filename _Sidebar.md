@@ -10,7 +10,12 @@
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
         * **[GazeHighlightShaderFactory](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlightshaderfactory-)**
         * **[IGazeHighlightShader](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#igazehighlightshader-)**
-        * **[CustomFixationDataStream](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
+        * **[CustomFixationDataStream](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#fixationdetection-)**
+        * **[FixationDetection](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#customfixationdatastream-)**
+        * **[KeyboardHook](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#keyboardhook-)**
+        * **[PointSmoother](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#pointsmoother-)**
+        * **[ScrollControl](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#scrollcontrol-)**
+
     *  **State Machine**
 
 * **EyeTracker SDK's**
