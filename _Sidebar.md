@@ -14,6 +14,8 @@
         * **[ScrollControl](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#scrollcontrol-)**
         * **[VirtualMouse](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
 
+    * **[External Libraries](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
+
     *  **State Machine**
 
 * **EyeTracker SDK's**
