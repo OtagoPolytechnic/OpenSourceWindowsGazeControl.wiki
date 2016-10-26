@@ -100,3 +100,18 @@ FixationDetections fixationState is set back to EFixationState.WaitingForFixatio
 **How it works:** KeyboardHook utilities methods from user32.dll to hook into the windows api. It does this by creating and inserting  a delegate that points back to method in the managed CLI code of the KeyboardHook Class, in this case LowlevelKBhookDelegate points at method HookCallBack. When eve HookCallBack is called it uses a Marshaller to convert unmanaged data in lParam back to something the local CLI can use which is an int that represents a keycode. When this happens the OnkeyPresesed event is raised and the vkCode is converted into a Key passed via a HookedKeyboardEvent. Any method subscribed to OnkeyPressed event receives the last key the was pressed on the keyboard. It is important when utilizing this class to remove the hook via UnHookKeyboard() method when the host application closes, as it could potentially leave windows in an unstable condition as the hook is in a series chain and if not removed may stop other hooks from receiving key presses.
 
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/HookedKeyboardEventArgs.PNG" align="right">
+
+---
+
+### PointSmoother [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#PointSmoother)
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/PointSmoother.PNG" align="right">
+
+**NOTE:** currently not used, as the CustomFixationDataStream has the same smoothing effect on the data, can be implement for extra smoothing by changing bool usePointSmoother to true in the FixationDetection Class.
+
+**Purpose:** To collect Gaze coordinates into a ring buffer and from these points return the average gaze location which smooths the data and removes the jumping around that appears in a raw gaze data stream..
+
+
+**How it works:** When PointSmoother  is instantiated it is given a integer which represent how big the buffer is, as UpdateAndGetSmoothPoint() is called, the buffer is filled up, and a smoother point relative to the previous call is passed back. The larger the buffer the smoother the points are but also the slow gaze responds to to changes.
+
+---
