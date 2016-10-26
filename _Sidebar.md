@@ -15,7 +15,7 @@
         * **[KeyboardHook](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#keyboardhook-)**
         * **[PointSmoother](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#pointsmoother-)**
         * **[ScrollControl](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#scrollcontrol-)**
-    * **[VirtualMouse](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
+        * **[VirtualMouse](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
 
     *  **State Machine**
 
