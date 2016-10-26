@@ -124,3 +124,11 @@ FixationDetections fixationState is set back to EFixationState.WaitingForFixatio
 **How it works:** When PointSmoother  is instantiated it is given a integer which represent how big the buffer is, as UpdateAndGetSmoothPoint() is called, the buffer is filled up, and a smoother point relative to the previous call is passed back. The larger the buffer the smoother the points are but also the slow gaze responds to to changes.
 
 ---
+
+### ScrollControl [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#ScrollControl)
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ScrollControl.PNG" align="right">
+
+**Purpose:**track a users gaze and computer this into actions that scroll the in-focus window up, down, left and right.
+
+**How it Works:**
