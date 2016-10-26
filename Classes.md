@@ -136,3 +136,12 @@ The actual scrolling is run by a timer called scrollStepTimer, on its elapse eve
 
 ---
 
+### VirtualMouse [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#virtualMouse)
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/VirtualMouse.PNG" align="right">
+
+**Purpose:** Simulate functions a physical mouse provides, left, right, double, and middle click. Scroll and move mouse position.
+
+**How it works:** VirtualMouse utilises methods from user32.dll and windowsInput.dll. Each pubic method takes a xy cooridate, its uses this coordinate to first call SetCursorPos which moves the on screen mouse cursor, then the actual function of the method is call eg left click. **Note** that windowsinput.dll is was compiled to include a MiddleMouseButton click, this function is not avaliable in other versions found on the internet more info can be found here [External libraries](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/External-Libraries) 
+
+
