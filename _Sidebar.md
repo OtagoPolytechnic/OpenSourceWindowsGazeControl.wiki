@@ -1,8 +1,5 @@
 * **[Home](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
 
-* **Installation**
-
-* **User Guide**
 
 * **[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)**
     *  **[Application Architecture](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Application-Architecture)**
