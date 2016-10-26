@@ -101,6 +101,15 @@ FixationDetections fixationState is set back to EFixationState.WaitingForFixatio
 
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/HookedKeyboardEventArgs.PNG" align="right">
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ---
 
 ### PointSmoother [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#PointSmoother)
