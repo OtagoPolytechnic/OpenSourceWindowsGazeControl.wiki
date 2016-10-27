@@ -18,4 +18,4 @@
     *  **State Machine**
 
 * **EyeTracker SDK's**
-    * **TobiEyeX**
+    * **[Tobii EyeX](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/EyeTracker-SDK's#tobii-eyex)**
