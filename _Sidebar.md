@@ -1,4 +1,4 @@
-* **[Home](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
+* **[Information for Dev's](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
 
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
