@@ -1,7 +1,5 @@
 * **[Home](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
 
-
-* **[Developer Guide](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Developer-Guide)**
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
         * **[GazeHighlightShaderFactory](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlightshaderfactory-)**
