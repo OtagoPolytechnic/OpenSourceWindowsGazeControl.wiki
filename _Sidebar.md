@@ -1,4 +1,5 @@
 * **[Information for Dev's](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki)**
+    * **[Creating Install Package](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Creating-and-install-package)**
 
     *  **[Classes](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes)**
         * **[GazeHighlight](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#gazehighlight)**
