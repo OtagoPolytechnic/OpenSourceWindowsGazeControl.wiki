@@ -7,8 +7,8 @@ The C# SDK for the EyeX is avaliable here: http://developer.tobii.com/ , To down
 
 To use this project with the Tobii EyeX you need to reference the following 64bit dll files.
 
-"OpenSourceWindowsGazeControl\lib\x64\EyeXFramework.dll"
+    "OpenSourceWindowsGazeControl\lib\x64\EyeXFramework.dll"
 
-"OpenSourceWindowsGazeControl\lib\x64\Tobii.EyeX.Client.Net20.dll"
+    "OpenSourceWindowsGazeControl\lib\x64\Tobii.EyeX.Client.Net20.dll"
 
 ![eyex dll](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/eyex%20required%20dlls.PNG)
