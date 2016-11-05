@@ -1,1 +1,0 @@
-GazeKeyboard instantiates the keyboard
