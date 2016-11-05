@@ -144,4 +144,10 @@ The actual scrolling is run by a timer called scrollStepTimer, on its elapse eve
 
 **How it works:** VirtualMouse utilises methods from user32.dll and windowsInput.dll. Each pubic method takes a xy cooridate, its uses this coordinate to first call SetCursorPos which moves the on screen mouse cursor, then the actual function of the method is call eg left click. **Note** that windowsinput.dll is was compiled to include a MiddleMouseButton click, this function is not avaliable in other versions found on the internet more info can be found here [External libraries](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/External-Libraries) 
 
+---
 
+###GazeKeyboard
+
+**Purpose:** Creates the keyboard and returns it
+
+**How it works:** OptikeyLite uses a WPF forms Window object to create the keyboard. The services that allow OptikeyLite to accept input, simulate output and make predictive text suggestions are created and provided to the keyboard. The WindowManipulationServcie is then created which gives options for resizing, re positioning, changing opacity and state.  This uses persistent settings found in settings under OptikeyLite properties. The window is then returned.
