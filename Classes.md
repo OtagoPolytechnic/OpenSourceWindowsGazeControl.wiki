@@ -151,3 +151,11 @@ The actual scrolling is run by a timer called scrollStepTimer, on its elapse eve
 **Purpose:** Creates the keyboard and returns it
 
 **How it works:** OptikeyLite uses a WPF forms Window object to create the keyboard. The services that allow OptikeyLite to accept input, simulate output and make predictive text suggestions are created and provided to the keyboard. The WindowManipulationServcie is then created which gives options for resizing, re positioning, changing opacity and state.  This uses persistent settings found in settings under OptikeyLite properties. The window is then returned.
+
+---
+
+###ZoomLens
+
+**Purpose:** Zooms in on an area of the screen for precised clicking
+
+**How it works:** ...
