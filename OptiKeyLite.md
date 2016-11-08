@@ -48,7 +48,7 @@
 
 ##Menu Options
 
->Clicking the 'Menu' icon will take you to the menu where you can change opacity, language, size and position and exit the application.
+>Clicking the 'Menu' icon will take you to the menu where you can change opacity, language and size and position.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/KeyboardMenu.png?raw=true)
 
