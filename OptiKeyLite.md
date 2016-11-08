@@ -13,33 +13,28 @@
 >Using the left and right buttons on each side of the keyboard will take you to different sets of number, symbol and function keys.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/NavLeftRight.png?raw=true)
-![Alt text](/ReadMeImages/NavLeftRight.png)
 
 >Clicking the '1of2'/'2of2' buttons will show more.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/NextKeys.PNG?raw=true)
-![Alt text](/ReadMeImages/NextKeys.PNG)
 
 ###Predictive Text
 
 >Begin typing keys and OptiKey will begin to add word predictions above the input field. Once the desired word has been displayed simply click it to add it the the input field. Clicking the left and right arrows in the top corners will show more predictions.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/WordPrediction.PNG?raw=true)
-![Alt text](/ReadMeImages/WordPrediction.PNG)
 
 ###Text to Speech
 
 >Click the "Text to Speech" button and Optikey will speak the word or sentence in the input box
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/TextToSpeech.PNG?raw=true)
-![Alt text](/ReadMeImages/TextToSpeech.PNG)
 
 ###Clearing Text
 
 >Optikey allows you to clear one character at a time, one word at a time or clear all text.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/Clearing.png?raw=true)
-![Alt text](/ReadMeImages/Clearing.png)
 
 
 ###Adding to the Dictionary
@@ -47,7 +42,6 @@
 >To add words to the dictionary simply type the desired word and click the plus sign icon at the top left of the keyboard. The word will be added to the dictionary and will pop up as a word prediction.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/AddToDictionary.png?raw=true)
-![Alt text](/ReadMeImages/AddToDictionary.png)
 
 
 ###Multikey Selection
@@ -55,42 +49,32 @@
 >Multi key selection allows you to more efficiently type words and sentences. To start multi key selection first toggle it on by clicking the bellow icon. Multi key selection can be set to ON for one word only, LOCKED ON for constant multi key selection, look for the pad lock icon in the top left when toggling multi key selection. Start the first letter of the word as you normally would, once the first letter has been entered just hover over each of the subsequent letters just long enough for the circle to begin filling. No need to worry about double letters, Optikey will figure that out for you. When you get to the last letter fully select it (i.e. allow the circle to completely fill) to signal that you are finished capturing the word. Optikey will give a best match for what was typed, you will be able to select alternative words from the predictions above the input field.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/MultiKeySelection.PNG?raw=true)
-![Alt text](/ReadMeImages/MultiKeySelection.PNG)
-
 
 ##Menu Options
 
 >Clicking the 'Menu' icon will take you to the menu where you can change opacity, language, size and position and exit the application.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/KeyboardMenu.png?raw=true)
-![Alt text](/ReadMeImages/KeyboardMenu.png)
-
 
 ###Changing Language
 
 >Click the 'Language' menu item to choose from the available languages. Changing languages will provide you with a keyboard layout appropriate for the chosen language. Optikey will also give predictions for that language.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/MenuLanguage.png?raw=true)
-![Alt text](/ReadMeImages/MenuLanguage.png)
-
 
 ###Resizing
 
 >Click the 'Size and Position' key to adjust the height of the keyboard and it vertical position.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/MenuResizing.png?raw=true)
-![Alt text](/ReadMeImages/MenuResizing.png)
 
 >Click the bellow icons to adjust the vertical dock position of the keyboard.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/SizeAndPositionDockMenu.png?raw=true)
-![Alt text](/ReadMeImages/SizeAndPositionDockMenu.png)
 
 >Click the bellow icons to adjust the height of the keyboard.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/SizeAndPositionHeightMenu.png?raw=true)
-![Alt text](/ReadMeImages/SizeAndPositionHeightMenu.png)
-
 
 ##Advanced settings
 
@@ -102,7 +86,6 @@
 -Editing dictionary entries
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/MenuSettings.png?raw=true)
-![Alt text](/ReadMeImages/MenuSettings.png)
 
 ##Modifying layouts
 
@@ -110,17 +93,14 @@
 >You will need to define the columns and rows you require. The code below will create a grid with two rows and two columns.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/LayoutColumnRowDef.PNG?raw=true)
-![Alt text](/ReadMeImages/LayoutColumnRowDef.PNG)
 
 >Next you will need to define the key you wish to use.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ButtonDef.PNG?raw=true)
- ![Alt text](/ReadMeImages/ButtonDef.PNG)
 
- > The first line defines where the button will appear in the grid. Note that the coordinates are 0 based. In this case the button will be placed in the 3rd row, 23rd column and will span across 4 rows and 2 columns. The second line will define the image that is used.The third line sets the text that will appear when the key is hovered over.
+> The first line defines where the button will appear in the grid. Note that the coordinates are 0 based. In this case the button will be placed in the 3rd row, 23rd column and will span across 4 rows and 2 columns. The second line will define the image that is used.The third line sets the text that will appear when the key is hovered over.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/LetterIconDef.PNG?raw=true)
-  ![Alt text](/ReadMeImages/LetterIconDef.PNG)
 
 >A keyboard key can be used. Note that you can set a lower case and upper case icon, the icon on the keyboard will change when the shift key is down. The last line defines what will happen when the button is clicked. In the case of a character the value is just the character. In the case of a keyboard function key (e.g menu button) the key value is an enum that is passed to KeyValues.cs (under Models).
 
@@ -131,12 +111,10 @@
 >To add a new language to OptikeyLite start by creating a new folder under Views>Keyboards><LANGUAGE-NAME. Right click the folder and add>class>Window(WPF) name it Alpha.xaml. A template layout can be found under Views>Keyboards>Common>KeyboardTemplate. Change the first line in the layout point to the new layout e.g.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/LayoutNaming.PNG?raw=true)
-![Alt text](/ReadMeImages/LayoutNaming.PNG)
 
 >Layout the keyboard as desired. Now a new language needs to be added. Add the new language to Enums>Languages as <LANGUAGE><COUNTRY> (e.g. EnglishUS). Add a definition for the language further down in the "ToDescription" and "ToCultureInfo" methods. Go to Enums>FunctionKeys and add your new language. Next go to Models>KeyValues and add a new key value (Note: this is in alphabetical order. Try to keep it this way!!). Further down in that same file create the new dictionary.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/KeyValueLanguage.PNG?raw=true)
-![Alt text](/ReadMeImages/KeyValueLanguage.PNG)
 
 >add another KeyValuePair<string, Languages> with the new language
 
@@ -145,6 +123,5 @@
 >Finally go to UI>Controls>KeyboardHost and add a definition for the new keyboard.
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/KeyboardHostDef.PNG?raw=true)
-![Alt text](/ReadMeImages/KeyboardHostDef.PNG)
 
 >Now the new language has been added a button can be added to Views>Keyboards>Common>Language.xaml file so it can be selected by the user.
