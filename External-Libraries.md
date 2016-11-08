@@ -7,3 +7,7 @@ Since merging with the Optikey code and not needing to implement a middle click 
 
     "OpenSourceWindowsGazeControl\lib\"
 
+
+### Taskbar-like form
+
+We make our gaze toolbar form behave like taskbar, this require the knowledge of win32 api, however we find a library that can achieve this, which is here http://www.codeproject.com/Articles/3728/C-does-Shell-Part this website provide detailed explaination of how that works.
