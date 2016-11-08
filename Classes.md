@@ -154,7 +154,7 @@ The actual scrolling is run by a timer called scrollStepTimer, on its elapse eve
 
 ---
 
-###ZoomLens
+### ZoomLens
 
 **Purpose:** Zooms in on an area of the screen for precised clicking
 
@@ -163,7 +163,7 @@ This class can also reposition itself to account for edges and corners of the sc
 
 ---
 
-###StateManager
+### StateManager
 
 **Purpose:** Manages System States
 
