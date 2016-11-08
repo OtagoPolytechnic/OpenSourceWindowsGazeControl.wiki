@@ -167,4 +167,4 @@ This class can also reposition itself to account for edges and corners of the sc
 
 **Purpose:** Manages System States
 
-**How it works:** 
+**How it works:** The state machine is similar to a Finite State Machine (FSM) This class controls the flow of the program by keeping track of various states and flags. It works by running the update() and action() method in an infinite loop. The update() method controls what state the system should be in and determines if the system should change states. After the update() method the action() method is called, this method executes the necessary actions at each state e.g during the zooming state, the StateManager instantiates the ZoomLens class in order to execute the zooming function.
