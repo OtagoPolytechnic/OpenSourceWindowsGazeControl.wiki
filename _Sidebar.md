@@ -14,11 +14,11 @@
 (https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
         * **[ZoomLens]
 (https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#ZoomLens-)**
+        * **[StateManager]
+(https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#StateManager-)**
 
 
     * **[External Libraries](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
-
-    *  **State Machine**
 
 * **EyeTracker SDK's**
     * **[Tobii EyeX](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/EyeTracker-SDK's#tobii-eyex)**
