@@ -4,10 +4,6 @@
 
 ##Using Optikey
 
-###Installing
-
->
-
 ###Navigation
 
 >Using the left and right buttons on each side of the keyboard will take you to different sets of number, symbol and function keys.
