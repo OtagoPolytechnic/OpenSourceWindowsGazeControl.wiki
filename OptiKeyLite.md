@@ -72,17 +72,6 @@
 
 ![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/SizeAndPositionHeightMenu.png?raw=true)
 
-##Advanced settings
-
->Click the 'Settings' button will open the advanced settings window. The advanced settings window contains options for:
--Themes, fonts and notifications
--Volume and sounds
--Language and sentence options
--Input source and settings
--Editing dictionary entries
-
-![](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/MenuSettings.png?raw=true)
-
 ##Modifying layouts
 
 >To modify an existing layout first find the layout under UI>Views. Layouts are written in xaml files.
