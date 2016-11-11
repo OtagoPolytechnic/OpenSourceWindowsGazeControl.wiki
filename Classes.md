@@ -112,6 +112,17 @@ FixationDetections fixationState is set back to EFixationState.WaitingForFixatio
 
 ---
 
+### ShortcutKeyWorker
+
+<img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/ShortCutKeyWorker.PNG" align="right">
+
+**Purpose:** Monitor keyboard key presses for keys assigned to GazeTooBar functions, if a assigned key is pressed signal the statemanager to run the associated function.
+
+
+**How it works** When instantiated ShortCutkeyWorker subscribes to the KeyBoardHooks OnkeyPressed event, it is also passed in a dictionary that maps functions of the GazeToolBar to keyboard keys. When OnKeypressed event happens the RunKeyFunction() method is called, this converts the key pressed into a string, which is passed into a series of if statements (couldn't use a switch here as c# required a constant value) to check if the pressed key is assigned to a function. The mapped keys and functions are stored in a Dictionary. The Enum ActioToBePerformed is used as key in a dictionary which is used to associate a function with a key, as these Enums are always going to be the same and cover all the functions available, this also allows the associated keys to be changed. This way no matter what key is assigned to a function of the tool bar it can always be linked back to a GazeToolBar function. If the key is found to mapped to a function two thing happen, flags are raised to interrupt the state machine and transitions into the requested function and the coordinates of the users gaze are recorded. The state machine uses these coordinates to show a zoom window and then proceed with the requested function.
+
+---
+
 ### PointSmoother [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#PointSmoother)
 
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/PointSmoother.PNG" align="right">
