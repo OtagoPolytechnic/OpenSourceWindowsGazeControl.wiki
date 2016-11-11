@@ -10,6 +10,7 @@
         * **[KeyboardHook](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#keyboardhook-)**
         * **[PointSmoother](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#pointsmoother-)**
         * **[ScrollControl](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#scrollcontrol-)**
+        * **[ShortcutkeyWorker](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#shortcutkeyworker)
         * **[VirtualMouse]
 (https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes#virtualmouse-)**
         * **[ZoomLens]
